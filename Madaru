@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MADARU | Salud y Confianza</title>
+  <style>
+    :root {
+      --bg-page: #f5f7f8;
+      --bg-card: #ffffff;
+      --bg-btn: #f8fafc;
+      --bg-btn-hover: #eef2f6;
+      --border-soft: #e2e8f0;
+      --text-main: #0f172a;
+      --text-muted: #64748b;
+      --accent: #0f766e;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 28px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 420px;
+      background: var(--bg-card);
+      border-radius: 22px;
+      padding: 28px 20px 24px;
+      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+      border: 1px solid var(--border-soft);
+      text-align: center;
+      align-self: flex-start;
+    }
+
+    .logo-img {
+      width: 84px;
+      height: 84px;
+      object-fit: contain;
+      border-radius: 16px;
+      margin: 0 auto 12px;
+      display: block;
+    }
+
+    .brand-name {
+      margin: 0;
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      color: var(--text-main);
+    }
+
+    .accent-bar {
+      width: 44px;
+      height: 4px;
+      background-color: var(--accent);
+      border-radius: 999px;
+      margin: 10px auto 12px;
+    }
+
+    .tagline {
+      margin: 0 0 22px;
+      font-size: 14px;
+      line-height: 1.45;
+      color: var(--text-muted);
+    }
+
+    .links-list {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      margin-bottom: 24px;
+    }
+
+    .link-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-decoration: none;
+      background: var(--bg-btn);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      padding: 14px 16px;
+      color: var(--text-main);
+      transition: background-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .link-card:hover {
+      background: var(--bg-btn-hover);
+      transform: translateY(-1px);
+    }
+
+    .link-text {
+      text-align: left;
+    }
+
+    .link-title {
+      display: block;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .link-sub {
+      display: block;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .arrow {
+      font-size: 18px;
+      color: var(--text-muted);
+      margin-left: 12px;
+    }
+
+    .verified {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+
+    .socials {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .social-btn {
+      text-decoration: none;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-main);
+      background: var(--bg-btn);
+      border: 1px solid var(--border-soft);
+      padding: 8px 14px;
+      border-radius: 999px;
+      transition: background-color 0.2s ease;
+    }
+
+    .social-btn:hover {
+      background: var(--bg-btn-hover);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <!-- Si tienes un archivo de logo (ej. logo-madaru.png), descomenta la línea de abajo -->
+    <!-- <img src="logo-madaru.png" alt="Logo MADARU" class="logo-img" /> -->
+
+    <h1 class="brand-name">MADARU</h1>
+    <div class="accent-bar"></div>
+    <p class="tagline">MADARU, orientación y confianza en cada atención</p>
+
+    <div class="links-list">
+      <a class="link-card" href="https://maps.google.com/?q=Chavin+de+Huantar+Ancash" target="_blank" rel="noopener noreferrer">
+        <div class="link-text">
+          <span class="link-title">Ubicación</span>
+          <span class="link-sub">Encuéntranos fácilmente y llega sin perderte</span>
+        </div>
+        <span class="arrow">&rsaquo;</span>
+      </a>
+
+      <a class="link-card" href="https://wa.me/51999999999?text=Hola%20MADARU%2C%20quisiera%20consultar%20por%20un%20producto" target="_blank" rel="noopener noreferrer">
+        <div class="link-text">
+          <span class="link-title">Consultas y pedidos por WhatsApp</span>
+          <span class="link-sub">Escríbenos directamente para atención rápida</span>
+        </div>
+        <span class="arrow">&rsaquo;</span>
+      </a>
+
+      <!-- Botón adicional recomendado: cotizaciones y proformas directas -->
+      <a class="link-card" href="https://wa.me/51999999999?text=Hola%20MADARU%2C%20me%20podr%C3%ADan%20compartir%20una%20cotizaci%C3%B3n%20o%20proforma%3F" target="_blank" rel="noopener noreferrer">
+        <div class="link-text">
+          <span class="link-title">Cotizaciones y proformas</span>
+          <span class="link-sub">Solicita precios y disponibilidad al instante</span>
+        </div>
+        <span class="arrow">&rsaquo;</span>
+      </a>
+
+      <a class="link-card" href="https://tu-catalogo-o-tienda.com" target="_blank" rel="noopener noreferrer">
+        <div class="link-text">
+          <span class="link-title">Catálogo y suplementos</span>
+          <span class="link-sub">Revisa presentaciones y opciones disponibles</span>
+        </div>
+        <span class="arrow">&rsaquo;</span>
+      </a>
+
+      <a class="link-card" href="https://tu-enlace-de-resenas.com" target="_blank" rel="noopener noreferrer">
+        <div class="link-text">
+          <span class="link-title">Reseñas</span>
+          <span class="link-sub">Cuéntanos cómo fue tu experiencia de compra</span>
+        </div>
+        <span class="arrow">&rsaquo;</span>
+      </a>
+    </div>
+
+    <div class="verified">Canales oficiales</div>
+
+    <div class="socials">
+      <a class="social-btn" href="https://www.tiktok.com/@madaru60" target="_blank" rel="noopener noreferrer">TikTok</a>
+      <a class="social-btn" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+      <a class="social-btn" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </div>
+  </main>
+</body>
+</html>
